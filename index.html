@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial 2026</title>
+    <style>
+        /* AQUÍ VA TODO EL DISEÑO, NO FALTA NADA */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0B1A3F; /* Azul oscuro */
+            color: #FFFFFF;
+        }
+
+        nav {
+            background-color: #162D60;
+            padding: 15px 30px;
+            border-bottom: 3px solid #FFC107; /* Dorado */
+        }
+
+        nav h1 {
+            color: #FFC107;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #FFC107;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(11, 26, 63, 0.9), rgba(11, 26, 63, 0.9));
+        }
+
+        header h2 {
+            font-size: 45px;
+            color: #FFC107;
+            margin-bottom: 20px;
+        }
+
+        .datos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .dato {
+            background-color: #162D60;
+            padding: 10px 20px;
+            border-radius: 5px;
+            border-left: 3px solid #FFC107;
+        }
+
+        .contador {
+            font-size: 40px;
+            color: #FFC107;
+            background-color: #162D60;
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 8px;
+            border: 2px solid #FFC107;
+            margin-top: 15px;
+        }
+
+        section {
+            padding: 50px 20px;
+            background-color: #10224E;
+        }
+
+        section h3 {
+            text-align: center;
+            font-size: 30px;
+            color: #FFFFFF;
+            margin-bottom: 40px;
+        }
+
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .tarjeta {
+            background-color: #0B1A3F;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #FFC107;
+        }
+
+        .tarjeta h4 {
+            color: #FFC107;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .tarjeta a {
+            color: #FFC107;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0B1A3F;
+            border-top: 3px solid #FFC107;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ -->
+    <nav>
+        <h1>⚽ MUNDIAL 2026</h1>
+        <a href="index.html">INICIO</a>
+        <a href="sedes.html">SEDES</a>
+        <a href="calendario.html">CALENDARIO</a>
+
+    <!-- CABECERA -->
+    <header>
+        <h2>LA COPA DEL MUNDO <br> NORTEAMÉRICA 2026</h2>
+        <p>Por primera vez en la historia, tres países se unen para recibir la fiesta más grande del deporte. México, Estados Unidos y Canadá listos para escribir historia.</p>
+
+        <div class="datos">
+            <div class="dato">📍 16 CIUDADES</div>
+            <div class="dato">🏟️ 16 ESTADIOS</div>
+            <div class="dato">👥 48 SELECCIONES</div>
+        </div>
+
+        <div class="contador" id="cuenta">000 : 00 : 00 : 00</div>
+    </header>
+
+    <!-- CONTENIDO -->
+    <section>
+        <h3>EXPLORA EL TORNEO</h3>
+        <div class="tarjetas">
+            
+            <div class="tarjeta">
+                <h4>🌍 PAÍSES Y SEDES</h4>
+                <p>Conoce las ciudades y estadios donde se jugarán los partidos más emocionantes.</p>
+                <a href="sedes.html">Ver detalles →</a>
+            </div>
+
+            <div class="tarjeta">
+                <h4>📅 FECHAS Y HORARIOS</h4>
+                <p>Consulta el calendario completo desde la inauguración hasta la gran final.</p>
+                <a href="calendario.html">Ver fechas →</a>
+            </div>
+
+            <div class="tarjeta">
+                <h4>🌟 PROTAGONISTAS</h4>
+                <p>Descubre a las estrellas que brillarán en los estadios de todo el continente.</p>
+                <a href="estrellas.html">Ver jugadores →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PIE -->
+    <footer>
+        <p>© 2026 Copa Mundial FIFA | Proyecto Escolar | 🇲🇽 🇺🇸 🇨🇦</p>
+    </footer>
+
+    <script>
+        // CUENTA REGRESIVA FUNCIONANDO
+        function tiempo() {
+            let fecha = new Date("June 11, 2026 16:00:00").getTime();
+            let ahora = new Date().getTime();
+            let falta = fecha - ahora;
+
+            let d = Math.floor(falta / (1000 * 60 * 60 * 24));
+            let h = Math.floor((falta % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            let m = Math.floor((falta % (1000 * 60 * 60)) / (1000 * 60));
+            let s = Math.floor((falta % (1000 * 60)) / 1000);
+
+            document.getElementById("cuenta").innerHTML = 
+                (d<100?"0"+d:d) + " : " + 
+                (h<10?"0"+h:h) + " : " + 
+                (m<10?"0"+m:m) + " : " + 
+                (s<10?"0"+s:s);
+        }
+        setInterval(tiempo, 1000);
+    </script>
+
+</body>
+</html>

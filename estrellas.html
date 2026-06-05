@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial 2026 | Estrellas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0B1A3F; /* Azul oscuro */
+            color: #FFFFFF;
+        }
+
+        /* MENÚ DE NAVEGACIÓN */
+        nav {
+            background-color: #162D60;
+            padding: 15px 30px;
+            border-bottom: 3px solid #FFC107; /* Dorado */
+        }
+
+        nav h1 {
+            color: #FFC107;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover, .activo {
+            color: #FFC107;
+        }
+
+        /* TÍTULO DE LA PÁGINA */
+        .titulo-pagina {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #10224E;
+        }
+
+        .titulo-pagina h2 {
+            color: #FFC107;
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        /* CONTENEDOR DE JUGADORES */
+        .contenedor {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .jugador {
+            background-color: #162D60;
+            padding: 25px 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #FFC107;
+            transition: transform 0.3s ease;
+        }
+
+        .jugador:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 5px 15px rgba(255, 193, 7, 0.2);
+        }
+
+        .foto-jugador {
+            width: 70px;
+            height: 70px;
+            background-color: #0B1A3F;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+        }
+
+        .jugador h3 {
+            color: #FFC107;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .pais {
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 6px;
+            color: #FFFFFF;
+        }
+
+        .posicion {
+            font-size: 13px;
+            color: #CBD5E1;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        .descripcion {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #E2E8F0;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0B1A3F;
+            border-top: 3px solid #FFC107;
+            margin-top: 30px;
+            color: #CBD5E1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ -->
+    <nav>
+        <h1>⚽ MUNDIAL 2026</h1>
+        <a href="index.html">INICIO</a>
+        <a href="sedes.html">SEDES</a>
+        <a href="calendario.html">CALENDARIO</a>
+        <a href="estrellas.html" class="activo">ESTRELLAS</a>
+    </nav>
+
+    <!-- ENCABEZADO -->
+    <div class="titulo-pagina">
+        <h2>⭐ LAS ESTRELLAS DEL TORNEO</h2>
+        <p>Los jugadores que iluminarán los estadios de Norteamérica</p>
+    </div>
+
+    <!-- TARJETAS DE JUGADORES -->
+    <div class="contenedor">
+
+        <div class="jugador">
+            <div class="foto-jugador">🔴</div>
+            <h3>LIONEL MESSI</h3>
+            <div class="pais">🇦🇷 ARGENTINA</div>
+            <div class="posicion">DELANTERO</div>
+            <p class="descripcion">El mejor de la historia. Buscando revalidar el título y cerrar su ciclo en mundiales en el continente americano.</p>
+        </div>
+
+        <div class="jugador">
+            <div class="foto-jugador">🔵</div>
+            <h3>CHRISTIAN PULISIC</h3>
+            <div class="pais">🇺🇸 ESTADOS UNIDOS</div>
+            <div class="posicion">EXTREMO</div>
+            <p class="descripcion">Capitán y líder del equipo anfitrión. La esperanza de todo un país para brillar en casa y llegar lejos.</p>
+        </div>
+
+        <div class="jugador">
+            <div class="foto-jugador">🟢</div>
+            <h3>HIRVING LOZANO</h3>
+            <div class="pais">🇲🇽 MÉXICO</div>
+            <div class="posicion">EXTREMO IZQUIERDO</div>
+            <p class="descripcion">El "Chucky". Velocidad, regate y desborde. Será la referencia ofensiva de México jugando en su propia tierra.</p>
+        </div>
+
+        <div class="jugador">
+            <div class="foto-jugador">🟡</div>
+            <h3>VINÍCIUS JR.</h3>
+            <div class="pais">🇧🇷 BRASIL</div>
+            <div class="posicion">DELANTERO</div>
+            <p class="descripcion">Magia y talento puro. El heredero del fútbol brasileño, favorito para ser la gran estrella y revelación del torneo.</p>
+        </div>
+
+        <div class="jugador">
+            <div class="foto-jugador">🟠</div>
+            <h3>KYLIAN MBAPPÉ</h3>
+            <div class="pais">🇫🇷 FRANCIA</div>
+            <div class="posicion">DELANTERO</div>
+            <p class="descripcion">Velocidad imparable. El actual rey del fútbol mundial, buscará ganar su segundo título consecutivo con Francia.</p>
+        </div>
+
+        <div class="jugador">
+            <div class="foto-jugador">🟣</div>
+            <h3>ALPHONSO DAVIES</h3>
+            <div class="pais">🇨🇦 CANADÁ</div>
+            <div class="posicion">LATERAL IZQUIERDO</div>
+            <p class="descripcion">El ídolo local. Velocidad y potencia. El jugador más importante de Canadá, que jugará en casa ante su gente.</p>
+        </div>
+
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>© 2026 Copa Mundial FIFA | Proyecto Escolar | 🇲🇽 🇺🇸 🇨🇦</p>
+    </footer>
+
+</body>
+</html>

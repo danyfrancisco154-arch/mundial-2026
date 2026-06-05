@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial 2026 | Calendario</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <nav class="menu-principal">
+        <div class="logo">⚽ MUNDIAL 2026</div>
+        <ul class="enlaces-menu">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="sedes.html">SEDES</a></li>
+            <li><a href="calendario.html" class="activo">CALENDARIO</a></li>
+            <li><a href="estrellas.html">ESTRELLAS</a></li>
+        </ul>
+    </nav>
+
+    <header class="pagina-titulo">
+        <h1>📅 CALENDARIO DE PARTIDOS</h1>
+        <p>Todos los encuentros, horarios y sedes, organizados por etapas</p>
+    </header>
+
+    <section class="contenedor-calendario">
+
+        <div class="bloque-fase">
+            <h2>FASE DE GRUPOS</h2>
+
+            <div class="partido">
+                <div class="fecha">JUEVES 11 DE JUNIO</div>
+                <div class="equipos">
+                    <span>MÉXICO 🇲🇽</span>
+                    <span class="vs">VS</span>
+                    <span>EL SALVADOR 🇸🇻</span>
+                </div>
+                <div class="lugar">16:00 hrs | Estadio Azteca, CDMX</div>
+            </div>
+
+            <div class="partido">
+                <div class="fecha">VIERNES 12 DE JUNIO</div>
+                <div class="equipos">
+                    <span>ESTADOS UNIDOS 🇺🇸</span>
+                    <span class="vs">VS</span>
+                    <span>COLOMBIA 🇨🇴</span>
+                </div>
+                <div class="lugar">18:00 hrs | Los Ángeles, EE.UU.</div>
+            </div>
+
+            <div class="partido">
+                <div class="fecha">VIERNES 12 DE JUNIO</div>
+                <div class="equipos">
+                    <span>CANADÁ 🇨🇦</span>
+                    <span class="vs">VS</span>
+                    <span>PERÚ 🇵🇪</span>
+                </div>
+                <div class="lugar">20:00 hrs | Toronto, Canadá</div>
+            </div>
+        </div>
+
+        <div class="bloque-fase final">
+            <h2>FINAL</h2>
+            <div class="partido">
+                <div class="fecha">DOMINGO 19 DE JULIO</div>
+                <div class="equipos">
+                    <span>GANADOR SEMI 1</span>
+                    <span class="vs">VS</span>
+                    <span>GANADOR SEMI 2</span>
+                </div>
+                <div class="lugar">17:00 hrs | Nueva York, EE.UU.</div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="pie">
+        <p>© 2026 Copa Mundial FIFA | Proyecto Escolar | 🇲🇽 🇺🇸 🇨🇦</p>
+    </footer>
+
+</body>
+</html>
